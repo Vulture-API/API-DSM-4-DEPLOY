@@ -1,0 +1,7 @@
+# Code Owners - Governanca de Release e Deploy
+# Alteracoes nos caminhos abaixo exigem revisao do Responsavel pelo Release.
+
+/.github/ @EnricoGermano
+/aws/ @EnricoGermano
+/scripts/ @EnricoGermano
+/docs/ @EnricoGermano
