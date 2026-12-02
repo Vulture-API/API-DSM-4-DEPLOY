@@ -1,0 +1,28 @@
+# Configuracao automatica de Release Notes no GitHub Releases
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+    authors:
+      - dependabot
+  categories:
+    - title: Novas Funcionalidades
+      labels:
+        - feat
+        - enhancement
+    - title: Correcoes de Bugs
+      labels:
+        - fix
+        - bug
+    - title: DevOps, Infra e Deploy
+      labels:
+        - devops
+        - infra
+        - ci/cd
+    - title: Documentacao
+      labels:
+        - docs
+        - documentation
+    - title: Outras Alteracoes
+      labels:
+        - "*"
